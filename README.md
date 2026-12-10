@@ -13,6 +13,8 @@ pip install -r requirements.txt
 
 #Postgre sql external 
 postgresql://satkari:plu1KWNht3cgi6GxlkvdPIpJ8pqjCTbr@dpg-dcc1407lk1mc73fv55lg-a.ohio-postgres.render.com/agentmemory_0b9y
+#Postgre sql Internal
+postgresql://satkari:plu1KWNht3cgi6GxlkvdPIpJ8pqjCTbr@dpg-dcc1407lk1mc73fv55lg-a/agentmemory_0b9y
 
 
 ✈️ TripMate AI — A Multi-Agent Travel Planner with LangGraph
